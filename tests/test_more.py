@@ -3549,6 +3549,12 @@ class IteratorWithWeakReferences:
 
 
 class IsliceExtendedTests(TestCase):
+    def test_negative_step_on_a_generator(self):
+        self.assertEqual(
+            list(mi.islice_extended((x for x in range(5)), None, None, -2)),
+            [4, 2, 0],
+        )
+
     def test_all(self):
         iterable = ['0', '1', '2', '3', '4', '5']
         indexes = [*range(-4, 10), None]
