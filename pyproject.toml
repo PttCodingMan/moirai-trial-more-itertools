@@ -62,6 +62,7 @@ exclude = [
 ]
 
 [tool.ruff]
+extend-exclude = ["scripts"]
 indent-width = 4
 line-length = 79
 target-version = "py310"
