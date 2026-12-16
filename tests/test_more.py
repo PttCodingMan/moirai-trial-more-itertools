@@ -135,6 +135,9 @@ class FirstTests(TestCase):
         with self.assertRaises(ValueError):
             mi.first([])
 
+    def test_empty_with_default(self):
+        self.assertEqual(mi.first([], 'x'), 'x')
+
     def test_default(self):
         self.assertEqual(mi.first([], 'boo'), 'boo')
 
