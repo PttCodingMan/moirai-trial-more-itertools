@@ -48,6 +48,9 @@ def load_tests(loader, tests, ignore):
 
 
 class ChunkedTests(TestCase):
+    def test_n_larger_than_input(self):
+        self.assertEqual(list(mi.chunked('ab', 5)), [['a', 'b']])
+
     """Tests for ``chunked()``"""
 
     def test_even(self):
